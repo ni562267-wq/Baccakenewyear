@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>baccake — Торты на Новый год в Гродно</title>
+<meta name="description" content="Выберите оформление и начинку торта, подготовьте заявку и обсудите заказ с Татьяной в Instagram.">
+<link rel="stylesheet" href="style.css">
+<script defer src="content.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="cherry" viewBox="0 0 44 44">
+<g stroke="#22573d" stroke-width="2"><path d="M11 26Q24 16 26 3Q23 15 33 28"/><path fill="#357347" d="M26 5Q15 0 6 13Q18 15 26 5M26 5Q36 3 41 15Q30 15 26 5"/></g>
+<path fill="#b10f32" stroke="#920f2b" d="M11 23C-1 18-2 39 11 39C23 39 24 19 11 23ZM32 25C21 19 20 41 32 41C45 41 45 21 32 25Z"/>
+<path stroke="#ffced0" stroke-width="2" d="M6 27l-1 3M27 29l-1 3"/></symbol>
+<symbol id="ig" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.6"/><circle cx="18" cy="6" r=".7"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+</defs></svg>
+<header>
+<a class="logo" href="#"><svg><use href="#cherry"/></svg>baccake</a>
+<nav><a href="#works">Торты</a><a href="#flavors">Начинки и цены</a><a href="#faq">Вопросы</a></nav>
+<a aria-label="Корзина в новой вкладке" href="cart.html" target="_blank" rel="noopener" class="btn bag"><svg viewBox="0 0 24 24"><path d="M4 7h16l1 14H3L4 7ZM8 9V6a4 4 0 0 1 8 0v3"/></svg>Корзина <span id="count" aria-live="polite">0</span></a>
+</header>
+<main>
+<section class="hero">
+<div class="intro">
+<div class="city"><svg viewBox="0 0 24 24"><path d="M12 22S4 14 4 9a8 8 0 0 1 16 0c0 5-8 13-8 13Z"/><circle cx="12" cy="9" r="3"/></svg>Гродно · На заказ</div>
+<h1>Торты<br><span>на Новый год</span></h1>
+<p>Бенто в подарок и торты от 1 кг для всей семьи. Выберите оформление и узнайте, свободна ли ваша дата.</p>
+<div class="buttons"><a class="btn primary" href="https://ig.me/m/baccake_" target="_blank" rel="noopener"><svg><use href="#ig"/></svg>Написать в Direct</a>
+<a class="btn" href="#works">Выбрать торт ↓</a></div>
+</div>
+<div class="cover">
+<img src="winter.webp" id="heroPic" alt="Новогодний торт с пряничными домиками" fetchpriority="high">
+<div class="bar"><button id="like">Хочу похожий ↗</button><button aria-label="Предыдущий торт" id="prev"><svg><use href="#arrow"/></svg></button><button aria-label="Следующий торт" id="next"><svg><use href="#arrow"/></svg></button></div>
+</div>
+</section>
+<section class="wrap" id="works">
+<div class="heading"><h2>Новогодняя коллекция</h2><small id="notice">Иллюстрации для выбора оформления</small></div>
+<div id="gallery"></div><button id="switch" class="btn">Другие идеи оформления ↓</button>
+</section>
+<section class="wrap split" id="flavors">
+<div><h2>Начинки и цены</h2><p>Выберите вкус, укажите вес и добавьте торт в корзину.</p><small id="priceNote"></small><a class="btn" href="https://ig.me/m/baccake_" target="_blank" rel="noopener">Уточнить стоимость ↗</a></div>
+<div><div id="options"></div><a href="cart.html" target="_blank" rel="noopener" id="review" class="btn primary" hidden></a></div>
+</section>
+<section class="wrap split" id="faq">
+<div><h2>Частые вопросы</h2><img class="pine" alt="Пряничные домики и ёлочки на торте" loading="lazy" src="winter.webp"></div>
+<div>
+<details open><summary>Как узнать, свободна ли дата?</summary><p>Напишите в <a href="https://ig.me/m/baccake_" target="_blank" rel="noopener">Direct</a> дату праздника и количество гостей. Я проверю, смогу ли взять заказ.</p></details>
+<details><summary>Можно заказать торт по своему фото?</summary><p>Да, пришлите фото в Direct. Укажите, что хотите сохранить или изменить — цвет, надпись или декор.</p></details>
+<details><summary>Какой вес выбрать?</summary><p>Для небольшого подарка есть бенто примерно на 300, 500 или 700 г. Праздничные торты — от 1 кг. Если сомневаетесь, напишите, сколько будет гостей.</p></details>
+<details><summary>Декор входит в цену торта?</summary><p>Декор рассчитывается отдельно. Чтобы узнать итоговую стоимость, пришлите пример оформления и укажите начинку и вес.</p></details>
+<details><summary>Какие начинки есть для бенто?</summary><p>Ягодный, молочная нежность, макфлури, медовик, наполеон и сникерс.</p></details>
+<details><summary>Как получить заказ?</summary><p>Напишите, где и когда вам удобно получить торт в Гродно. Возможность доставки или самовывоза уточним в переписке.</p></details>
+</div>
+</section>
+<section class="finale"><div><h2>Пусть Новый год<br>будет сладким!</h2><p>Напишите, когда нужен торт и сколько будет гостей. Помогу выбрать вес и начинку.</p><a class="btn primary" href="https://ig.me/m/baccake_" target="_blank" rel="noopener"><svg><use href="#ig"/></svg>Написать в Direct</a></div></section>
+</main>
+<footer><a href="#" class="logo">baccake</a><a class="social" href="https://www.instagram.com/baccake_/" target="_blank" rel="noopener"><svg><use href="#ig"/></svg>@baccake_</a></footer>
+<a id="sticky" class="btn primary" href="https://ig.me/m/baccake_" target="_blank" rel="noopener"><svg><use href="#ig"/></svg>Написать в Direct</a>
+<dialog aria-label="Просмотр торта"><button id="close" aria-label="Закрыть">×</button><img id="large" alt=""><button class="btn primary" id="choose">Хочу похожий торт <svg><use href="#arrow"/></svg></button></dialog>
+</body></html>
